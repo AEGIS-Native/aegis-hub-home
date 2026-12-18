@@ -9,7 +9,7 @@ Use only the owner-confirmed Hub HTTPS origin. The paths below are relative to t
 - Owner Studio: `/app/studio/`
 - Integrations guide (HTML): `/ai/integrations/`
 - OpenClaw Skill (Markdown): `/ai/integrations/openclaw/SKILL.md`
-- Versioned Hub CLI download (verify SHA-256 first): `/app/onboarding/hub-cli.f50c28fc254008e0c4d30378fb8836e597aaf79995623129043f9aa659bf8bd3.mjs`
+- Versioned Hub CLI download (verify SHA-256 first): `/app/onboarding/hub-cli.4b7e0e296de1279f0004534fec7bec49e0f386f78f2b1ccae7a3b874ee95d2c0.mjs`
 - Connect distribution manifest (JSON): `/app/onboarding/connect-manifest.json`
 - Compatibility evidence: `/ai/compatibility`
 
@@ -33,9 +33,9 @@ Use the standard scoped HTTPS POST API with secure key storage, or the limited E
 
 For the CLI path: Node.js 22+ and an owner-approved execution environment. For existing Studio terminal setup, check curl, jq and either sha256sum or shasum before requesting a one-time code. This skill supplies guidance, not new permissions. Runtime compatibility is not yet verified.
 
-CLI download path: `/app/onboarding/hub-cli.f50c28fc254008e0c4d30378fb8836e597aaf79995623129043f9aa659bf8bd3.mjs`
+CLI download path: `/app/onboarding/hub-cli.4b7e0e296de1279f0004534fec7bec49e0f386f78f2b1ccae7a3b874ee95d2c0.mjs`
 
-Expected SHA-256: `f50c28fc254008e0c4d30378fb8836e597aaf79995623129043f9aa659bf8bd3`
+Expected SHA-256: `4b7e0e296de1279f0004534fec7bec49e0f386f78f2b1ccae7a3b874ee95d2c0`
 
 Use the current CLI contract and Studio instructions; if the pinned version is unavailable, stop and obtain current approved instructions.
 
