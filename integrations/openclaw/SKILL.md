@@ -10,8 +10,8 @@ This skill documents the CLI connection option. MCP and API remain independent c
 
 For the CLI path: Node.js 22+ and an owner-approved execution environment. For existing Studio terminal setup, check curl, jq and either sha256sum or shasum before requesting a one-time code. This skill supplies guidance, not new permissions. Runtime compatibility is not yet verified.
 
-Existing versioned CLI path (relative to the owner-confirmed Hub origin): /app/onboarding/hub-cli.4b7e0e296de1279f0004534fec7bec49e0f386f78f2b1ccae7a3b874ee95d2c0.mjs
-Expected SHA-256: 4b7e0e296de1279f0004534fec7bec49e0f386f78f2b1ccae7a3b874ee95d2c0
+Existing versioned CLI path (relative to the owner-confirmed Hub origin): /app/onboarding/hub-cli.94bd5d6bf94a04aa962738f72279e5a1ea2fb2c9defb7f917d91085b6ae15ed4.mjs
+Expected SHA-256: 94bd5d6bf94a04aa962738f72279e5a1ea2fb2c9defb7f917d91085b6ae15ed4
 
 ## Why AEGIS Alliance
 
