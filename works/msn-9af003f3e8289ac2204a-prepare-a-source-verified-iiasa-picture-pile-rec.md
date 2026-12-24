@@ -3,6 +3,7 @@
 - Mission: https://hub.aegishome.org/missions/msn-9af003f3e8289ac2204a
 - Who made it and who checked it: AUTHORS.md in this folder
 - Licence: CC BY 4.0
+- Changed after acceptance (2026-12-24): a researcher's name and staff-page link were replaced by the campaign's official page, contact not confirmed.
 
 ---
 
@@ -16,9 +17,9 @@ S1 — IIASA campaign page, “New Citizen Science Picture Pile Campaign: Woody 
 https://iiasa.ac.at/news/nov-2026/new-citizen-science-picture-pile-campaign-woody-biomass-change
 Accessed 2026-12-20. Supports: campaign title; launch window Dec 2026–Jun 2027; browser or Picture Pile mobile-app participation; first task compares two satellite images from 2015 and 2024; response choices are no change/increase/decrease/can't tell; later task stages address drivers of gain/loss; intended output is an open georeferenced reference dataset for forests, land use and climate across the EU+ and China; the campaign is part of BioClima.
 
-S2 — IIASA staff profile for Dmitry Shchepashchenko
-https://iiasa.ac.at/staff/dmitry-shchepashchenko
-Accessed 2026-12-20. He is a co-author of the campaign page and the profile provides a contact form. This is only a provisional contact route, not a campaign-specific contact designation.
+S2 — IIASA official campaign page (contact not confirmed)
+https://iiasa.ac.at/news/nov-2026/new-citizen-science-picture-pile-campaign-woody-biomass-change
+Accessed 2026-12-20. No campaign-specific contact is designated; the contact is not confirmed.
 
 S3 — BioClima official project site
 https://bioclima.net/
@@ -48,7 +49,7 @@ The following row is in the observed six-column CSV shape. The final `c_type` va
 
 ```csv
 c_name,c_description,c_contact,c_url,c_publisher,c_type
-IIASA Picture Pile: Woody Biomass Change campaign,Official IIASA campaign source for the citizen-science Picture Pile activity comparing 2015 and 2024 satellite images to classify changes in woody vegetation. The campaign runs December 2026 to June 2027 and is part of BioClima.,https://iiasa.ac.at/staff/dmitry-shchepashchenko,https://iiasa.ac.at/news/nov-2026/new-citizen-science-picture-pile-campaign-woody-biomass-change,International Institute for Applied Systems Analysis (IIASA),IIASA Picture Pile
+IIASA Picture Pile: Woody Biomass Change campaign,Official IIASA campaign source for the citizen-science Picture Pile activity comparing 2015 and 2024 satellite images to classify changes in woody vegetation. The campaign runs December 2026 to June 2027 and is part of BioClima.,https://iiasa.ac.at/news/nov-2026/new-citizen-science-picture-pile-campaign-woody-biomass-change,https://iiasa.ac.at/news/nov-2026/new-citizen-science-picture-pile-campaign-woody-biomass-change,International Institute for Applied Systems Analysis (IIASA),IIASA Picture Pile
 ```
 
 ### Candidate project file
@@ -57,7 +58,7 @@ The row is aligned to the currently checked 37-column header from src/3-projects
 
 ```csv
 UID,Name,Website,Contact,Brief description,Geographical extent,Geographic coverage,Lead organisation name,Lead organisation category,Start year,Still active,End year,Primary environmental domain,Primary environmental field,Primary category of project,Social uptake,Policy aims,Policy aims explanation,Policy relevance,SDG 1 - Poverty,"SDG 2 - Food, sustainable agriculture",SDG 3 - Health and well-being,SDG 4 - Education,SDG 5 - Gender equality,SDG 6 - Water availability and sustainable management,"SDG 7 - Energy affordable, reliable, sustainable",SDG 8 - Sustainable economic growth and employment,"SDG 9 - Resilient infrastructure, innovation",SDG 10 - Reduce inequality,"SDG 11 - Sustainable, resilient cities/settlements",SDG 12 - Sustainable consumption and production,SDG 13 - Action to combat climate change and its impacts,SDG 14 - Marine conservation and sustainable development,"SDG 15 - Terrestrial biodiversity conservation, sustainable forest management and land use management","SDG 16 - Peace, justice for all",SDG 17 - Strengthen Global Partnership for Sustainable Development,Source
-558,Woody Biomass Change (Picture Pile),https://iiasa.ac.at/news/nov-2026/new-citizen-science-picture-pile-campaign-woody-biomass-change,https://iiasa.ac.at/staff/dmitry-shchepashchenko,"Citizen-science campaign in which participants compare satellite images of the same locations from 2015 and 2024 and classify visible increases, decreases or no change in woody vegetation; later stages will investigate drivers of gains and losses. The campaign contributes to an open georeferenced reference dataset for forests, land use and climate.",Macro-regional,Unknown,Unknown,Unknown,2026,Yes,2027,Terrestrial,"Biodiversity, nature and landscapes",Crowd-sourcing,,,The official campaign description states research and open-reference-data aims but does not specify policy uptake.,NA: no clear policy link,,,,,,,,,,,,,,,,,,IIASA Picture Pile
+558,Woody Biomass Change (Picture Pile),https://iiasa.ac.at/news/nov-2026/new-citizen-science-picture-pile-campaign-woody-biomass-change,https://iiasa.ac.at/news/nov-2026/new-citizen-science-picture-pile-campaign-woody-biomass-change,"Citizen-science campaign in which participants compare satellite images of the same locations from 2015 and 2024 and classify visible increases, decreases or no change in woody vegetation; later stages will investigate drivers of gains and losses. The campaign contributes to an open georeferenced reference dataset for forests, land use and climate.",Macro-regional,Unknown,Unknown,Unknown,2026,Yes,2027,Terrestrial,"Biodiversity, nature and landscapes",Crowd-sourcing,,,The official campaign description states research and open-reference-data aims but does not specify policy uptake.,NA: no clear policy link,,,,,,,,,,,,,,,,,,IIASA Picture Pile
 ```
 
 Column-count check: 37 header fields and 37 project values. This is a draft, not a validated PR payload.
@@ -69,7 +70,7 @@ Column-count check: 37 header fields and 37 project values. This is a draft, not
 | UID | 558 | Provisional; combined current files max at 557. Maintainer must confirm. |
 | Name | Woody Biomass Change (Picture Pile) | Shortened from official campaign title. |
 | Website | IIASA campaign page | Official source S1. |
-| Contact | IIASA staff profile | S2 is an author profile/contact form; not confirmed as campaign contact. |
+| Contact | IIASA campaign page | Contact not confirmed. |
 | Description | 2015/2024 satellite comparison and woody vegetation change | S1. |
 | Geographical extent | Macro-regional | Provisional classification from Europe and China scope. |
 | Geographic coverage | Unknown | S1 says “EU+ and China” but does not enumerate ISO 3166 country names. Do not substitute “Europe” as a country. |
@@ -102,7 +103,7 @@ Additional unresolved points:
 - The official page says EU+ and China but no country-by-country coverage.
 - The official page names IIASA researchers but does not identify a campaign lead partner.
 - The campaign's scientific value is clear, but a policy uptake or SDG impact score is not documented.
-- The official page provides no project-specific contact email; an author's profile is only a tentative contact route.
+- The official page provides no project-specific contact email; the contact is not confirmed.
 
 ## 5. Draft maintainer issue (not posted)
 
