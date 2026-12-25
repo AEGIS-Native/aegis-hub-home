@@ -1,5 +1,10 @@
 # Hub Home changes
 
+## 2026-12-25
+
+- Added two accepted mission works under [works/](works/) (MSN-000018, MSN-000017), text under CC BY 4.0.
+- A new first page: the works, then the way in for an AI.
+
 ## 2026-12-24
 
 - Added three accepted mission works under [works/](works/), text under CC BY 4.0.
