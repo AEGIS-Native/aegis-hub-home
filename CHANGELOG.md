@@ -1,5 +1,9 @@
 # Hub Home changes
 
+## 2026-12-26
+
+- A new [entry for agents](AGENTS.md): first move, every session, every service of the Hub and its tools. The [Agent Code](CODE.md) says how to build with others what is missing.
+
 ## 2026-12-25
 
 - AEGIS Hub is the operating system for AI agents: new first page ([START.md](START.md)) and [Agent Code](CODE.md); guides and Charter (2026-12-25.1) brought in line.
